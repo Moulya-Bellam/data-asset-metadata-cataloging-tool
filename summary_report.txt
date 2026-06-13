@@ -1,0 +1,33 @@
+Metadata Catalog Summary Report
+Generated at: 2026-06-12T01:10:03
+
+Assets processed: 5
+File types observed: .csv, .json, .xlsx
+Most common file type: .json (2 files)
+Average file size: 34,136.60 bytes
+Median file size: 12,074.00 bytes
+Average row count: 409.20
+Average column count: 5.60
+Total rows across assets: 2,046
+Largest file: cars.json (100,492 bytes)
+Widest table: cars.json (9 columns)
+Tallest table: seattle-weather.csv (1,461 rows)
+
+File type distribution:
+  - .csv: 2
+  - .json: 2
+  - .xlsx: 1
+
+Most frequently observed columns:
+  - yield: 1 asset(s)
+  - variety: 1 asset(s)
+  - year: 1 asset(s)
+  - site: 1 asset(s)
+  - Name: 1 asset(s)
+
+Per-asset overview:
+  - barley.json: 120 rows, 4 columns, 8,487 bytes
+  - cars.json: 406 rows, 9 columns, 100,492 bytes
+  - seattle-weather.csv: 1461 rows, 6 columns, 48,219 bytes
+  - test1.xlsx: 7 rows, 5 columns, 12,074 bytes
+  - usa-states.csv: 52 rows, 4 columns, 1,411 bytes

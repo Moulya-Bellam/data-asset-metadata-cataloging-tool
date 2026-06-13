@@ -1,0 +1,256 @@
+{
+  "generated_at": "2026-06-12T01:10:03",
+  "input_directory": "C:\\EDS\\moulya\\task-1-metadata-cataloging-tool\\sample_data",
+  "asset_count": 5,
+  "assets": [
+    {
+      "file_name": "barley.json",
+      "file_stem": "barley",
+      "relative_path": "barley.json",
+      "file_extension": ".json",
+      "file_type": "json",
+      "file_size_bytes": 8487,
+      "file_size_kb": 8.29,
+      "created_at": "2026-06-12T01:06:30",
+      "modified_at": "2026-06-12T01:06:30",
+      "row_count": 120,
+      "column_count": 4,
+      "column_names": [
+        "yield",
+        "variety",
+        "year",
+        "site"
+      ],
+      "data_types": {
+        "yield": "float64",
+        "variety": "object",
+        "year": "int64",
+        "site": "object"
+      },
+      "missing_value_counts": {
+        "yield": 0,
+        "variety": 0,
+        "year": 0,
+        "site": 0
+      },
+      "non_null_counts": {
+        "yield": 120,
+        "variety": 120,
+        "year": 120,
+        "site": 120
+      },
+      "categorical_distinct_counts": {
+        "variety": 10,
+        "year": 2,
+        "site": 6
+      },
+      "json_structure": "list"
+    },
+    {
+      "file_name": "cars.json",
+      "file_stem": "cars",
+      "relative_path": "cars.json",
+      "file_extension": ".json",
+      "file_type": "json",
+      "file_size_bytes": 100492,
+      "file_size_kb": 98.14,
+      "created_at": "2026-06-12T01:06:09",
+      "modified_at": "2026-06-12T01:06:09",
+      "row_count": 406,
+      "column_count": 9,
+      "column_names": [
+        "Name",
+        "Miles_per_Gallon",
+        "Cylinders",
+        "Displacement",
+        "Horsepower",
+        "Weight_in_lbs",
+        "Acceleration",
+        "Year",
+        "Origin"
+      ],
+      "data_types": {
+        "Name": "object",
+        "Miles_per_Gallon": "float64",
+        "Cylinders": "int64",
+        "Displacement": "float64",
+        "Horsepower": "float64",
+        "Weight_in_lbs": "int64",
+        "Acceleration": "float64",
+        "Year": "object",
+        "Origin": "object"
+      },
+      "missing_value_counts": {
+        "Name": 0,
+        "Miles_per_Gallon": 8,
+        "Cylinders": 0,
+        "Displacement": 0,
+        "Horsepower": 6,
+        "Weight_in_lbs": 0,
+        "Acceleration": 0,
+        "Year": 0,
+        "Origin": 0
+      },
+      "non_null_counts": {
+        "Name": 406,
+        "Miles_per_Gallon": 398,
+        "Cylinders": 406,
+        "Displacement": 406,
+        "Horsepower": 400,
+        "Weight_in_lbs": 406,
+        "Acceleration": 406,
+        "Year": 406,
+        "Origin": 406
+      },
+      "categorical_distinct_counts": {
+        "Name": 311,
+        "Cylinders": 5,
+        "Year": 12,
+        "Origin": 3
+      },
+      "json_structure": "list"
+    },
+    {
+      "file_name": "seattle-weather.csv",
+      "file_stem": "seattle-weather",
+      "relative_path": "seattle-weather.csv",
+      "file_extension": ".csv",
+      "file_type": "csv",
+      "file_size_bytes": 48219,
+      "file_size_kb": 47.09,
+      "created_at": "2026-06-12T01:06:08",
+      "modified_at": "2026-06-12T01:06:08",
+      "row_count": 1461,
+      "column_count": 6,
+      "column_names": [
+        "date",
+        "precipitation",
+        "temp_max",
+        "temp_min",
+        "wind",
+        "weather"
+      ],
+      "data_types": {
+        "date": "object",
+        "precipitation": "float64",
+        "temp_max": "float64",
+        "temp_min": "float64",
+        "wind": "float64",
+        "weather": "object"
+      },
+      "missing_value_counts": {
+        "date": 0,
+        "precipitation": 0,
+        "temp_max": 0,
+        "temp_min": 0,
+        "wind": 0,
+        "weather": 0
+      },
+      "non_null_counts": {
+        "date": 1461,
+        "precipitation": 1461,
+        "temp_max": 1461,
+        "temp_min": 1461,
+        "wind": 1461,
+        "weather": 1461
+      },
+      "categorical_distinct_counts": {
+        "date": 1461,
+        "temp_max": 67,
+        "temp_min": 55,
+        "weather": 5
+      }
+    },
+    {
+      "file_name": "test1.xlsx",
+      "file_stem": "test1",
+      "relative_path": "test1.xlsx",
+      "file_extension": ".xlsx",
+      "file_type": "xlsx",
+      "file_size_bytes": 12074,
+      "file_size_kb": 11.79,
+      "created_at": "2026-06-12T01:06:31",
+      "modified_at": "2026-06-12T01:06:31",
+      "row_count": 7,
+      "column_count": 5,
+      "column_names": [
+        "Unnamed: 0",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "data_types": {
+        "Unnamed: 0": "datetime64[ns]",
+        "A": "float64",
+        "B": "float64",
+        "C": "float64",
+        "D": "float64"
+      },
+      "missing_value_counts": {
+        "Unnamed: 0": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "non_null_counts": {
+        "Unnamed: 0": 7,
+        "A": 7,
+        "B": 7,
+        "C": 7,
+        "D": 7
+      },
+      "categorical_distinct_counts": {},
+      "worksheet_name": "Sheet1",
+      "worksheet_names": [
+        "Sheet1",
+        "Sheet2",
+        "Sheet3",
+        "Sheet4"
+      ],
+      "worksheet_count": 4
+    },
+    {
+      "file_name": "usa-states.csv",
+      "file_stem": "usa-states",
+      "relative_path": "usa-states.csv",
+      "file_extension": ".csv",
+      "file_type": "csv",
+      "file_size_bytes": 1411,
+      "file_size_kb": 1.38,
+      "created_at": "2026-06-12T01:06:08",
+      "modified_at": "2026-06-12T01:06:08",
+      "row_count": 52,
+      "column_count": 4,
+      "column_names": [
+        "Rank",
+        "State",
+        "Postal",
+        "Population"
+      ],
+      "data_types": {
+        "Rank": "int64",
+        "State": "object",
+        "Postal": "object",
+        "Population": "float64"
+      },
+      "missing_value_counts": {
+        "Rank": 0,
+        "State": 0,
+        "Postal": 0,
+        "Population": 0
+      },
+      "non_null_counts": {
+        "Rank": 52,
+        "State": 52,
+        "Postal": 52,
+        "Population": 52
+      },
+      "categorical_distinct_counts": {
+        "State": 52,
+        "Postal": 52
+      }
+    }
+  ]
+}
